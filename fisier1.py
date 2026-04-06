@@ -1,2 +1,3 @@
 print("linia 1")
 print("linia2")
+print("linia4")
